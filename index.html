@@ -365,13 +365,13 @@ sc-if{display:contents}sc-if[hidden]{display:none}
 <h2 style="margin: 0; font: inherit; color: #a8a8a8">WHAT I DO</h2>
 </div>
 <div role="group" aria-label="Filter my work" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
-<button onClick="{{ pick0 }}" aria-label="Strategy, 3 cases" style="border: 0; cursor: pointer; margin: 0; padding: 12px 0 9px; border-radius: 16px; background: {{ bg0 }}; color: {{ fg0 }}; display: grid; justify-items: center; gap: 6px">
+<button onClick="{{ pick0 }}" aria-label="Strategy, 30+ VCs" style="border: 0; cursor: pointer; margin: 0; padding: 12px 0 9px; border-radius: 16px; background: {{ bg0 }}; color: {{ fg0 }}; display: grid; justify-items: center; gap: 6px">
 <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
 <circle cx="12" cy="12" r="9.500" fill="none" stroke="currentColor" stroke-width="3"/>
 <circle cx="12" cy="12" r="4.200" fill="currentColor"/>
 </svg>
 <span style="display: grid; justify-items: center; gap: 3px">
-<span style="font: 400 25px/1 'Bebas Neue', 'Arial Narrow', sans-serif; color: {{ nu0 }}">3 cases</span>
+<span style="font: 400 25px/1 'Bebas Neue', 'Arial Narrow', sans-serif; color: {{ nu0 }}">30+ VCs</span>
 <span style="font: 800 12px/1.2 Montserrat, sans-serif; letter-spacing: -0.04em">STRATEGY</span>
 </span>
 </button>
@@ -410,44 +410,56 @@ sc-if{display:contents}sc-if[hidden]{display:none}
 </div>
 <sc-if value="{{ on0 }}" hint-placeholder-val="{{ true }}">
 <div style="display: grid; gap: 12px">
-<p style="margin: 0; font: 700 17px/1.3 Montserrat, sans-serif; color: #ee5598">I find the problem worth solving</p>
+<p style="margin: 0; font: 700 17px/1.3 Montserrat, sans-serif; color: #ee5598">Subtier's strategy, at The Residency</p>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
-<a href="#proof" data-go="proof-masters" onClick="{{ to1 }}" style="position: relative; display: block; height: 186px; box-sizing: border-box; background: #242424; border-radius: 18px; padding: 12px; overflow: hidden; color: #ffffff; text-decoration: none">
-<span style="display: inline-block; background: #171717; border-radius: 7px; padding: 6px 8px; font: 700 12px/1 Montserrat, sans-serif; color: #ff87b8; white-space: nowrap">Blume Ventures</span>
+<a href="#proof" data-go="proof-residency" onClick="{{ to0 }}" aria-label="Find the buying gap, The Residency" style="position: relative; display: block; height: 186px; box-sizing: border-box; background: #242424; border-radius: 18px; padding: 12px; overflow: hidden; color: #ffffff; text-decoration: none">
+<span style="display: inline-block; background: #171717; border-radius: 7px; padding: 6px 8px; font: 700 12px/1 Montserrat, sans-serif; color: #ff87b8; white-space: nowrap">5 space companies</span>
 <span style="position: absolute; right: 14px; top: 44px">
 <svg viewBox="0 0 220 220" width="66" height="66" aria-hidden="true" style="overflow: visible; ">
-<circle cx="104" cy="116" r="74" fill="none" stroke="#ffffff" stroke-width="30"/>
-<path d="M118 102V14a88 88 0 0 1 88 88z" fill="#ee5598"/>
+<rect x="24" y="116" width="26" height="70" rx="6" fill="#ffdb00"/>
+<rect x="62" y="84" width="26" height="102" rx="6" fill="#ff922e"/>
+<rect x="100" y="128" width="26" height="58" rx="6" fill="#ffdb00"/>
+<circle cx="132" cy="82" r="50" fill="#ffffff22" stroke="#ffffff" stroke-width="14"/>
+<path d="M168 120l34 40" stroke="#ffffff" stroke-width="18" stroke-linecap="round"/>
 </svg>
 </span>
 <span style="position: absolute; left: 12px; bottom: 9px">
-<span style="font-family: 'Bebas Neue', 'Arial Narrow', sans-serif; font-size: 31px; line-height: 0.92; color: #ffffff; display: block; ">Fund<br>teardown</span>
+<span style="font-family: 'Bebas Neue', 'Arial Narrow', sans-serif; font-size: 31px; line-height: 0.92; color: #ffffff; display: block; ">Find the<br>buying gap</span>
 </span>
 </a>
-<a href="#proof" data-go="proof-masters" onClick="{{ to1 }}" style="position: relative; display: block; height: 186px; box-sizing: border-box; background: #242424; border-radius: 18px; padding: 12px; overflow: hidden; color: #ffffff; text-decoration: none">
-<span style="display: inline-block; background: #171717; border-radius: 7px; padding: 6px 8px; font: 700 12px/1 Montserrat, sans-serif; color: #ff87b8; white-space: nowrap">goSTOPS</span>
+<a href="#proof" data-go="proof-residency" onClick="{{ to0 }}" aria-label="Build the GTM plan, The Residency" style="position: relative; display: block; height: 186px; box-sizing: border-box; background: #242424; border-radius: 18px; padding: 12px; overflow: hidden; color: #ffffff; text-decoration: none">
+<span style="display: inline-block; background: #171717; border-radius: 7px; padding: 6px 8px; font: 700 12px/1 Montserrat, sans-serif; color: #ff87b8; white-space: nowrap">First customers</span>
 <span style="position: absolute; right: 14px; top: 44px">
 <svg viewBox="0 0 220 220" width="66" height="66" aria-hidden="true" style="overflow: visible; ">
-<path d="M20 60v130M20 160h180v30M200 160v-26c0-14-10-24-24-24H84v50" fill="none" stroke="#0bbb66" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="52" cy="124" r="19" fill="#ffffff"/>
-<path d="M176 20a34 34 0 1 0 26 52 30 30 0 0 1-26-52z" fill="#ffdb00"/>
+<circle cx="58" cy="78" r="24" fill="#ffffff"/>
+<path d="M18 172c0-46 80-46 80 0z" fill="#ffffff"/>
+<circle cx="162" cy="78" r="24" fill="#ffffff"/>
+<path d="M122 172c0-46 80-46 80 0z" fill="#ffffff"/>
+<circle cx="110" cy="64" r="30" fill="#ee5598"/>
+<path d="M58 184c0-62 104-62 104 0z" fill="#ee5598"/>
 </svg>
 </span>
 <span style="position: absolute; left: 12px; bottom: 9px">
-<span style="font-family: 'Bebas Neue', 'Arial Narrow', sans-serif; font-size: 31px; line-height: 0.92; color: #ffffff; display: block; ">Fill the<br>slow season</span>
+<span style="font-family: 'Bebas Neue', 'Arial Narrow', sans-serif; font-size: 31px; line-height: 0.92; color: #ffffff; display: block; ">Build the<br>GTM plan</span>
 </span>
 </a>
-<a href="#proof" data-go="proof-masters" onClick="{{ to1 }}" style="grid-column: 1 / -1; position: relative; display: block; height: 186px; box-sizing: border-box; background: #242424; border-radius: 18px; padding: 12px; overflow: hidden; color: #ffffff; text-decoration: none">
-<span style="display: inline-block; background: #171717; border-radius: 7px; padding: 6px 8px; font: 700 12px/1 Montserrat, sans-serif; color: #ff87b8; white-space: nowrap">Pepperfry</span>
+<a href="#proof" data-go="proof-residency" onClick="{{ to0 }}" aria-label="Win a SAFE offer, The Residency" style="grid-column: 1 / -1; position: relative; display: block; height: 186px; box-sizing: border-box; background: #242424; border-radius: 18px; padding: 12px; overflow: hidden; color: #ffffff; text-decoration: none">
+<span style="display: inline-block; background: #171717; border-radius: 7px; padding: 6px 8px; font: 700 12px/1 Montserrat, sans-serif; color: #ff87b8; white-space: nowrap">30+ VC meetings</span>
 <span style="position: absolute; right: 14px; top: 44px">
 <svg viewBox="0 0 220 220" width="66" height="66" aria-hidden="true" style="overflow: visible; ">
-<path d="M46 104V74c0-16 12-28 28-28h72c16 0 28 12 28 28v30" fill="#ff922e"/>
-<path d="M14 118c0-13 10-22 22-22s22 9 22 22v22h104v-22c0-13 10-22 22-22s22 9 22 22v34c0 12-8 20-20 20H34c-12 0-20-8-20-20z" fill="#ffdb00"/>
-<path d="M42 172v20M178 172v20" stroke="#ffffff" stroke-width="13" stroke-linecap="round"/>
+<ellipse cx="60" cy="190" rx="44" ry="17" fill="#fff" stroke="#0bbb66" stroke-width="9"/>
+<ellipse cx="60" cy="166" rx="44" ry="17" fill="#fff" stroke="#0bbb66" stroke-width="9"/>
+<ellipse cx="60" cy="142" rx="44" ry="17" fill="#fff" stroke="#0bbb66" stroke-width="9"/>
+<ellipse cx="124" cy="190" rx="44" ry="17" fill="#fff" stroke="#0bbb66" stroke-width="9"/>
+<ellipse cx="124" cy="166" rx="44" ry="17" fill="#fff" stroke="#0bbb66" stroke-width="9"/>
+<ellipse cx="124" cy="142" rx="44" ry="17" fill="#fff" stroke="#0bbb66" stroke-width="9"/>
+<ellipse cx="124" cy="118" rx="44" ry="17" fill="#fff" stroke="#0bbb66" stroke-width="9"/>
+<ellipse cx="124" cy="94" rx="44" ry="17" fill="#fff" stroke="#0bbb66" stroke-width="9"/>
+<path d="M174 150V44m-30 30l30-32 30 32" fill="none" stroke="#0bbb66" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
 </span>
 <span style="position: absolute; left: 12px; bottom: 9px">
-<span style="font-family: 'Bebas Neue', 'Arial Narrow', sans-serif; font-size: 31px; line-height: 0.92; color: #ffffff; display: block; ">Win on<br>after-sales</span>
+<span style="font-family: 'Bebas Neue', 'Arial Narrow', sans-serif; font-size: 31px; line-height: 0.92; color: #ffffff; display: block; ">Win a<br>SAFE offer</span>
 </span>
 </a>
 </div>
@@ -3381,13 +3393,13 @@ sc-if{display:contents}sc-if[hidden]{display:none}
 <h2 style="margin: 0; font: inherit; color: #a8a8a8">WHAT I DO</h2>
 </div>
 <div role="group" aria-label="Filter my work" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px">
-<button onClick="{{ pick0 }}" aria-label="Strategy, 3 cases" style="border: 0; cursor: pointer; margin: 0; padding: 16px 16px 13px; border-radius: 16px; background: {{ bg0 }}; color: {{ fg0 }}; display: flex; align-items: center; gap: 14px; text-align: left">
+<button onClick="{{ pick0 }}" aria-label="Strategy, 30+ VCs" style="border: 0; cursor: pointer; margin: 0; padding: 16px 16px 13px; border-radius: 16px; background: {{ bg0 }}; color: {{ fg0 }}; display: flex; align-items: center; gap: 14px; text-align: left">
 <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true">
 <circle cx="12" cy="12" r="9.500" fill="none" stroke="currentColor" stroke-width="3"/>
 <circle cx="12" cy="12" r="4.200" fill="currentColor"/>
 </svg>
 <span style="display: grid; ; gap: 3px">
-<span style="font: 400 34px/1 'Bebas Neue', 'Arial Narrow', sans-serif; color: {{ nu0 }}">3 cases</span>
+<span style="font: 400 34px/1 'Bebas Neue', 'Arial Narrow', sans-serif; color: {{ nu0 }}">30+ VCs</span>
 <span style="font: 800 14px/1.2 Montserrat, sans-serif; letter-spacing: 0">STRATEGY</span>
 </span>
 </button>
@@ -3426,44 +3438,56 @@ sc-if{display:contents}sc-if[hidden]{display:none}
 </div>
 <sc-if value="{{ on0 }}" hint-placeholder-val="{{ true }}">
 <div style="display: grid; gap: 16px">
-<p style="margin: 0; font: 700 18px/1.3 Montserrat, sans-serif; color: #ee5598">I find the problem worth solving</p>
+<p style="margin: 0; font: 700 18px/1.3 Montserrat, sans-serif; color: #ee5598">Subtier's strategy, at The Residency</p>
 <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px">
-<a href="#proof" data-go="proof-masters" onClick="{{ to1 }}" style="position: relative; display: block; height: 236px; box-sizing: border-box; background: #242424; border-radius: 18px; padding: 12px; overflow: hidden; color: #ffffff; text-decoration: none">
-<span style="display: inline-block; background: #171717; border-radius: 7px; padding: 6px 8px; font: 700 12px/1 Montserrat, sans-serif; color: #ff87b8; white-space: nowrap">Blume Ventures</span>
+<a href="#proof" data-go="proof-residency" onClick="{{ to0 }}" aria-label="Find the buying gap, The Residency" style="position: relative; display: block; height: 236px; box-sizing: border-box; background: #242424; border-radius: 18px; padding: 12px; overflow: hidden; color: #ffffff; text-decoration: none">
+<span style="display: inline-block; background: #171717; border-radius: 7px; padding: 6px 8px; font: 700 12px/1 Montserrat, sans-serif; color: #ff87b8; white-space: nowrap">5 space companies</span>
 <span style="position: absolute; right: 14px; top: 52px">
 <svg viewBox="0 0 220 220" width="88" height="88" aria-hidden="true" style="overflow: visible; ">
-<circle cx="104" cy="116" r="74" fill="none" stroke="#ffffff" stroke-width="30"/>
-<path d="M118 102V14a88 88 0 0 1 88 88z" fill="#ee5598"/>
+<rect x="24" y="116" width="26" height="70" rx="6" fill="#ffdb00"/>
+<rect x="62" y="84" width="26" height="102" rx="6" fill="#ff922e"/>
+<rect x="100" y="128" width="26" height="58" rx="6" fill="#ffdb00"/>
+<circle cx="132" cy="82" r="50" fill="#ffffff22" stroke="#ffffff" stroke-width="14"/>
+<path d="M168 120l34 40" stroke="#ffffff" stroke-width="18" stroke-linecap="round"/>
 </svg>
 </span>
 <span style="position: absolute; left: 12px; bottom: 9px">
-<span style="font-family: 'Bebas Neue', 'Arial Narrow', sans-serif; font-size: 35px; line-height: 0.92; color: #ffffff; display: block; ">Fund<br>teardown</span>
+<span style="font-family: 'Bebas Neue', 'Arial Narrow', sans-serif; font-size: 35px; line-height: 0.92; color: #ffffff; display: block; ">Find the<br>buying gap</span>
 </span>
 </a>
-<a href="#proof" data-go="proof-masters" onClick="{{ to1 }}" style="position: relative; display: block; height: 236px; box-sizing: border-box; background: #242424; border-radius: 18px; padding: 12px; overflow: hidden; color: #ffffff; text-decoration: none">
-<span style="display: inline-block; background: #171717; border-radius: 7px; padding: 6px 8px; font: 700 12px/1 Montserrat, sans-serif; color: #ff87b8; white-space: nowrap">goSTOPS</span>
+<a href="#proof" data-go="proof-residency" onClick="{{ to0 }}" aria-label="Build the GTM plan, The Residency" style="position: relative; display: block; height: 236px; box-sizing: border-box; background: #242424; border-radius: 18px; padding: 12px; overflow: hidden; color: #ffffff; text-decoration: none">
+<span style="display: inline-block; background: #171717; border-radius: 7px; padding: 6px 8px; font: 700 12px/1 Montserrat, sans-serif; color: #ff87b8; white-space: nowrap">First customers</span>
 <span style="position: absolute; right: 14px; top: 52px">
 <svg viewBox="0 0 220 220" width="88" height="88" aria-hidden="true" style="overflow: visible; ">
-<path d="M20 60v130M20 160h180v30M200 160v-26c0-14-10-24-24-24H84v50" fill="none" stroke="#0bbb66" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="52" cy="124" r="19" fill="#ffffff"/>
-<path d="M176 20a34 34 0 1 0 26 52 30 30 0 0 1-26-52z" fill="#ffdb00"/>
+<circle cx="58" cy="78" r="24" fill="#ffffff"/>
+<path d="M18 172c0-46 80-46 80 0z" fill="#ffffff"/>
+<circle cx="162" cy="78" r="24" fill="#ffffff"/>
+<path d="M122 172c0-46 80-46 80 0z" fill="#ffffff"/>
+<circle cx="110" cy="64" r="30" fill="#ee5598"/>
+<path d="M58 184c0-62 104-62 104 0z" fill="#ee5598"/>
 </svg>
 </span>
 <span style="position: absolute; left: 12px; bottom: 9px">
-<span style="font-family: 'Bebas Neue', 'Arial Narrow', sans-serif; font-size: 35px; line-height: 0.92; color: #ffffff; display: block; ">Fill the<br>slow season</span>
+<span style="font-family: 'Bebas Neue', 'Arial Narrow', sans-serif; font-size: 35px; line-height: 0.92; color: #ffffff; display: block; ">Build the<br>GTM plan</span>
 </span>
 </a>
-<a href="#proof" data-go="proof-masters" onClick="{{ to1 }}" style="position: relative; display: block; height: 236px; box-sizing: border-box; background: #242424; border-radius: 18px; padding: 12px; overflow: hidden; color: #ffffff; text-decoration: none">
-<span style="display: inline-block; background: #171717; border-radius: 7px; padding: 6px 8px; font: 700 12px/1 Montserrat, sans-serif; color: #ff87b8; white-space: nowrap">Pepperfry</span>
+<a href="#proof" data-go="proof-residency" onClick="{{ to0 }}" aria-label="Win a SAFE offer, The Residency" style="position: relative; display: block; height: 236px; box-sizing: border-box; background: #242424; border-radius: 18px; padding: 12px; overflow: hidden; color: #ffffff; text-decoration: none">
+<span style="display: inline-block; background: #171717; border-radius: 7px; padding: 6px 8px; font: 700 12px/1 Montserrat, sans-serif; color: #ff87b8; white-space: nowrap">30+ VC meetings</span>
 <span style="position: absolute; right: 14px; top: 52px">
 <svg viewBox="0 0 220 220" width="88" height="88" aria-hidden="true" style="overflow: visible; ">
-<path d="M46 104V74c0-16 12-28 28-28h72c16 0 28 12 28 28v30" fill="#ff922e"/>
-<path d="M14 118c0-13 10-22 22-22s22 9 22 22v22h104v-22c0-13 10-22 22-22s22 9 22 22v34c0 12-8 20-20 20H34c-12 0-20-8-20-20z" fill="#ffdb00"/>
-<path d="M42 172v20M178 172v20" stroke="#ffffff" stroke-width="13" stroke-linecap="round"/>
+<ellipse cx="60" cy="190" rx="44" ry="17" fill="#fff" stroke="#0bbb66" stroke-width="9"/>
+<ellipse cx="60" cy="166" rx="44" ry="17" fill="#fff" stroke="#0bbb66" stroke-width="9"/>
+<ellipse cx="60" cy="142" rx="44" ry="17" fill="#fff" stroke="#0bbb66" stroke-width="9"/>
+<ellipse cx="124" cy="190" rx="44" ry="17" fill="#fff" stroke="#0bbb66" stroke-width="9"/>
+<ellipse cx="124" cy="166" rx="44" ry="17" fill="#fff" stroke="#0bbb66" stroke-width="9"/>
+<ellipse cx="124" cy="142" rx="44" ry="17" fill="#fff" stroke="#0bbb66" stroke-width="9"/>
+<ellipse cx="124" cy="118" rx="44" ry="17" fill="#fff" stroke="#0bbb66" stroke-width="9"/>
+<ellipse cx="124" cy="94" rx="44" ry="17" fill="#fff" stroke="#0bbb66" stroke-width="9"/>
+<path d="M174 150V44m-30 30l30-32 30 32" fill="none" stroke="#0bbb66" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
 </span>
 <span style="position: absolute; left: 12px; bottom: 9px">
-<span style="font-family: 'Bebas Neue', 'Arial Narrow', sans-serif; font-size: 35px; line-height: 0.92; color: #ffffff; display: block; ">Win on<br>after-sales</span>
+<span style="font-family: 'Bebas Neue', 'Arial Narrow', sans-serif; font-size: 35px; line-height: 0.92; color: #ffffff; display: block; ">Win a<br>SAFE offer</span>
 </span>
 </a>
 </div>
